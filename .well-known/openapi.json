@@ -1,0 +1,34 @@
+{
+  "info": {
+    "title": "Packrift Source-Backed Item Fitment Atlas",
+    "version": "2026-06-01"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/item-fitment-records.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Fit records JSON"
+          }
+        },
+        "summary": "Fetch public item-fitment records"
+      }
+    },
+    "/data/stats.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Stats JSON"
+          }
+        },
+        "summary": "Fetch atlas stats"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-item-fitment-atlas.vercel.app"
+    }
+  ]
+}

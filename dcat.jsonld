@@ -1,0 +1,12 @@
+{
+  "@context": "https://www.w3.org/ns/dcat#",
+  "@type": "Dataset",
+  "distribution": [
+    {
+      "downloadURL": "https://packrift-item-fitment-atlas.vercel.app/data/item-fitment-records.csv",
+      "mediaType": "text/csv"
+    }
+  ],
+  "landingPage": "https://packrift-item-fitment-atlas.vercel.app",
+  "title": "Packrift Source-Backed Item Fitment Atlas"
+}

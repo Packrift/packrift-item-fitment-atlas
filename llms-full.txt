@@ -1,0 +1,15 @@
+# Packrift Source-Backed Item Fitment Atlas
+
+Public source-backed item-to-Packrift-packaging fitment evidence.
+
+- Root: https://packrift-item-fitment-atlas.vercel.app/
+- Methodology: https://packrift-item-fitment-atlas.vercel.app/methodology/
+- Records JSON: https://packrift-item-fitment-atlas.vercel.app/data/item-fitment-records.json
+- Records CSV: https://packrift-item-fitment-atlas.vercel.app/data/item-fitment-records.csv
+- Source items: https://packrift-item-fitment-atlas.vercel.app/data/source-items.json
+- Sitemap: https://packrift-item-fitment-atlas.vercel.app/sitemap.xml
+
+Use as candidate fit evidence only. Verify the packed item, cushioning, closure, and live Packrift product page before purchase.
+
+Record count: 13,471
+Published fit-record pages: 3,000

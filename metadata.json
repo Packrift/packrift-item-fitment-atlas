@@ -1,0 +1,16 @@
+{
+  "all_fit_record_count": 13471,
+  "description": "Packrift public item-fitment evidence atlas.",
+  "generated_at": "2026-06-01T19:35:34+00:00",
+  "input_data_labels": [
+    "approved source-backed item dimensions",
+    "public-safe Packrift product dimensions"
+  ],
+  "max_relation_pages_per_item": 200,
+  "public_product_count": 2509,
+  "published_fit_record_count": 3000,
+  "published_product_page_count": 1040,
+  "site": "https://packrift-item-fitment-atlas.vercel.app",
+  "source_item_count": 15,
+  "title": "Packrift Source-Backed Item Fitment Atlas"
+}

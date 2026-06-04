@@ -1,0 +1,330 @@
+[
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [],
+    "fragile": false,
+    "height_in": 2.0,
+    "item_id": "binders",
+    "item_name": "binders",
+    "length_in": 11.625,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use Bindertek letter-size binder dimensions. Packrift fitment keeps binders in boxes because they are bend-sensitive and bulky.",
+    "recommended_product_families": [
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Bindertek binder dimensions guide",
+    "source_url": "https://www.bindertek.com/blog/binder-dimensions-and-what-they-mean/",
+    "weight_lb": 2.0,
+    "width_in": 11.375
+  },
+  {
+    "bend_sensitive": false,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": true,
+    "height_in": 4.0,
+    "item_id": "candle_jars_12oz",
+    "item_name": "candle jars 12oz",
+    "length_in": 3.5,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use the guide's 12 oz candle jar range. Packrift fitment keeps candle jars box-only with void fill because glass jar shipments are fragile.",
+    "recommended_product_families": [
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "LOM Glassworks candle jar size guide",
+    "source_url": "https://www.lomglassworks.com/candle-jar-size-guide/",
+    "weight_lb": 1.4,
+    "width_in": 3.5
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [],
+    "fragile": false,
+    "height_in": 0.25,
+    "item_id": "comic_books",
+    "item_name": "comic books",
+    "length_in": 10.5,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use BCW regular comic support dimensions as a conservative mailability proxy for protected standard comics.",
+    "recommended_product_families": [
+      "rigid-mailers",
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "BCW regular comic backing board dimensions",
+    "source_url": "https://www.bcwsupplies.com/regular-backing-boards",
+    "weight_lb": 0.5,
+    "width_in": 6.875
+  },
+  {
+    "bend_sensitive": false,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": false,
+    "height_in": 1.5,
+    "item_id": "dental_supply_kits",
+    "item_name": "dental supply kits",
+    "length_in": 8.5,
+    "moisture_sensitive": true,
+    "notes": "Source describes a customizable dental kit box at approximately 8.5 x 2.375 x 1.5 in. Packrift uses this as a non-fragile dental supply kit profile and keeps it box-only.",
+    "recommended_product_families": [
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Tess Oral Health build-a-kit box dimensions",
+    "source_url": "https://www.tessoralhealth.com/product/build-a-kit-in-a-box/",
+    "weight_lb": 1.5,
+    "width_in": 2.375
+  },
+  {
+    "bend_sensitive": false,
+    "clearance_in": 0.5,
+    "excluded_product_families": [],
+    "fragile": false,
+    "height_in": 2.0,
+    "item_id": "folded_apparel",
+    "item_name": "folded apparel",
+    "length_in": 12.0,
+    "moisture_sensitive": true,
+    "notes": "Source examples support folded apparel profiles such as folded shirts and jeans; Packrift uses a conservative 12 x 10 x 2 packed apparel profile for soft goods.",
+    "recommended_product_families": [
+      "poly-bags",
+      "mailers",
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Plus Packaging poly mailer measurement guide",
+    "source_url": "https://www.pluspackaging.com/blog/mailing-bags/how-to-measure-a-poly-mailer-for-shipping/",
+    "weight_lb": 1.2,
+    "width_in": 10.0
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": true,
+    "height_in": 2.0,
+    "item_id": "framed_prints",
+    "item_name": "framed prints",
+    "length_in": 14.0,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use the standard 11 x 14 frame face size. Packrift fitment uses 2 in as a conservative framed-print shipping thickness and keeps framed prints box-only.",
+    "recommended_product_families": [
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "FrameSize standard frame size chart",
+    "source_url": "https://framesize.io/",
+    "weight_lb": 3.0,
+    "width_in": 11.0
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [],
+    "fragile": false,
+    "height_in": 1.5,
+    "item_id": "hardcover_books",
+    "item_name": "hardcover books",
+    "length_in": 9.0,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use the common 6 x 9 hardcover/book trim profile. Packrift fitment uses 1.5 in as a conservative shipping thickness for a single hardcover book.",
+    "recommended_product_families": [
+      "boxes",
+      "rigid-mailers"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Amazon KDP trim size help",
+    "source_url": "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6",
+    "weight_lb": 2.0,
+    "width_in": 6.0
+  },
+  {
+    "bend_sensitive": false,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": false,
+    "height_in": 2.0,
+    "item_id": "hardware_kits",
+    "item_name": "hardware kits",
+    "length_in": 6.0,
+    "moisture_sensitive": true,
+    "notes": "Source recommends a 6 x 4 x 2 corrugated mailer for tools, small parts, nuts, and bolts. Packrift uses this as a non-fragile small hardware kit shipping profile and excludes poly bags as the primary shipper.",
+    "recommended_product_families": [
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Uline 6 x 4 x 2 Indestructo mailer small-parts use",
+    "source_url": "https://www.uline.com/Product/Detail/S-419/Indestructo-and-Literature-Mailers/6-x-4-x-2-White-Indestructo-Mailers",
+    "weight_lb": 1.0,
+    "width_in": 4.0
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": true,
+    "height_in": 0.44,
+    "item_id": "laptop_13",
+    "item_name": "laptop 13",
+    "length_in": 11.97,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use the current 13-inch MacBook Air size and weight. Packrift fitment keeps laptops box-only with clearance and excludes poly bags as the primary shipper.",
+    "recommended_product_families": [
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Apple MacBook Air technical specifications",
+    "source_url": "https://www.apple.com/macbook-air/specs/",
+    "weight_lb": 2.7,
+    "width_in": 8.46
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": true,
+    "height_in": 0.45,
+    "item_id": "laptop_15",
+    "item_name": "laptop 15",
+    "length_in": 13.4,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use the current 15-inch MacBook Air size and weight. Packrift fitment keeps laptops box-only with clearance and excludes poly bags as the primary shipper.",
+    "recommended_product_families": [
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Apple MacBook Air technical specifications",
+    "source_url": "https://www.apple.com/macbook-air/specs/",
+    "weight_lb": 3.3,
+    "width_in": 9.35
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [],
+    "fragile": false,
+    "height_in": 0.1,
+    "item_id": "photo_prints",
+    "item_name": "photo prints",
+    "length_in": 10.0,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use the standard 8 x 10 print size. Packrift fitment treats photo prints as bend-sensitive.",
+    "recommended_product_families": [
+      "rigid-mailers",
+      "mailers"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "DNP Hot Folder Print user guide standard print sizes",
+    "source_url": "https://dnpphoto.com/Portals/0/Resources/Hot_Folder_Print_2v1_User_Guide_EN.pdf",
+    "weight_lb": 0.2,
+    "width_in": 8.0
+  },
+  {
+    "bend_sensitive": false,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": false,
+    "height_in": 2.0,
+    "item_id": "sample_kits",
+    "item_name": "sample kits",
+    "length_in": 8.0,
+    "moisture_sensitive": true,
+    "notes": "Source describes an 8 x 6 x 2 mailer box as commonly used for product sample kits. Packrift keeps this profile non-fragile and box-only.",
+    "recommended_product_families": [
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Printing Ideas 8 x 6 x 2 mailer box sample-kit use",
+    "source_url": "https://www.printingideaspromos.com/p/product/79192aa7-ba9d-4a6e-97e8-19755945f61f/8-x-6-x-2-mailer-box",
+    "weight_lb": 1.2,
+    "width_in": 6.0
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": true,
+    "height_in": 0.2,
+    "item_id": "seven_inch_records",
+    "item_name": "seven inch records",
+    "length_in": 7.25,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use the listed 7-inch outer sleeve size. Packrift fitment treats record shipments as fragile and bend-sensitive.",
+    "recommended_product_families": [
+      "rigid-mailers",
+      "boxes"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Vinyl Club record size guide",
+    "source_url": "https://vinyl-club.com/beginners-guides/vinyl-record-size-guide-how-big-is-a-vinyl-record/",
+    "weight_lb": 0.4,
+    "width_in": 7.25
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": true,
+    "height_in": 0.28,
+    "item_id": "tablets",
+    "item_name": "tablets",
+    "length_in": 9.79,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use the current 11-inch iPad body size. Packrift fitment treats tablets as bend-sensitive electronics and excludes poly bags as the primary shipper.",
+    "recommended_product_families": [
+      "boxes",
+      "rigid-mailers"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Apple iPad 11-inch technical specifications",
+    "source_url": "https://www.apple.com/ipad-11/specs/",
+    "weight_lb": 1.05,
+    "width_in": 7.07
+  },
+  {
+    "bend_sensitive": true,
+    "clearance_in": 0.5,
+    "excluded_product_families": [
+      "poly-bags"
+    ],
+    "fragile": true,
+    "height_in": 0.25,
+    "item_id": "vinyl_lps",
+    "item_name": "vinyl lps",
+    "length_in": 12.375,
+    "moisture_sensitive": true,
+    "notes": "Source dimensions use a typical 12-inch LP cover size. Packrift fitment treats LP shipments as fragile and bend-sensitive.",
+    "recommended_product_families": [
+      "boxes",
+      "rigid-mailers"
+    ],
+    "source_last_verified_at": "2026-05-08",
+    "source_name": "Sound Matters vinyl record dimensions guide",
+    "source_url": "https://www.yoursoundmatters.com/vinyl-record-dimensions-a-complete-guide/",
+    "weight_lb": 1.0,
+    "width_in": 12.375
+  }
+]

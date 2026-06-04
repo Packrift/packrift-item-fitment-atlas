@@ -1,0 +1,207 @@
+{
+  "checks": {
+    "csv_files_parsed": 1,
+    "csv_rows": {
+      "data/item-fitment-records.csv": 13472
+    },
+    "excluded_artifact_hits": [],
+    "file_count_excluding_validation_receipt": 4088,
+    "final_file_count_including_validation_receipt": 4089,
+    "fit_record_html_pages": 3000,
+    "html_file_count": 4060,
+    "item_html_pages": 15,
+    "json_files_parsed": 15,
+    "jsonl_files_parsed": 1,
+    "jsonl_rows": {
+      "data/item-fitment-records.jsonl": 13471
+    },
+    "live_readbacks": {
+      "/": {
+        "bytes_sampled": 38535,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/",
+        "x_robots_tag": "index, follow"
+      },
+      "/.well-known/agent-manifest.json": {
+        "bytes_sampled": 3930,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/.well-known/agent-manifest.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/.well-known/ai-plugin.json": {
+        "bytes_sampled": 498,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/.well-known/ai-plugin.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/.well-known/openapi.json": {
+        "bytes_sampled": 676,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/.well-known/openapi.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/7d4ea0e32d6f4924b35d7b8c4e3a95f1.txt": {
+        "bytes_sampled": 33,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/7d4ea0e32d6f4924b35d7b8c4e3a95f1.txt",
+        "x_robots_tag": "index, follow"
+      },
+      "/CITATION.cff": {
+        "bytes_sampled": 227,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/CITATION.cff",
+        "x_robots_tag": "index, follow"
+      },
+      "/agent-manifest.json": {
+        "bytes_sampled": 3930,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/agent-manifest.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/build-summary.json": {
+        "bytes_sampled": 560,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/build-summary.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/data/item-fitment-records.csv": {
+        "bytes_sampled": 500000,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/data/item-fitment-records.csv",
+        "x_robots_tag": "index, follow"
+      },
+      "/data/item-fitment-records.json": {
+        "bytes_sampled": 500000,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/data/item-fitment-records.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/data/item-fitment-records.jsonl": {
+        "bytes_sampled": 500000,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/data/item-fitment-records.jsonl",
+        "x_robots_tag": "index, follow"
+      },
+      "/data/packrift-products.json": {
+        "bytes_sampled": 500000,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/data/packrift-products.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/data/schema.json": {
+        "bytes_sampled": 849,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/data/schema.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/data/source-items.json": {
+        "bytes_sampled": 11366,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/data/source-items.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/data/stats.json": {
+        "bytes_sampled": 496,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/data/stats.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/datacite.json": {
+        "bytes_sampled": 329,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/datacite.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/datapackage.json": {
+        "bytes_sampled": 693,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/datapackage.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/dcat.jsonld": {
+        "bytes_sampled": 361,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/dcat.jsonld",
+        "x_robots_tag": "index, follow"
+      },
+      "/fit-records/binders-12317ssfol/": {
+        "bytes_sampled": 4385,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/fit-records/binders-12317ssfol/",
+        "x_robots_tag": "index, follow"
+      },
+      "/items/binders/": {
+        "bytes_sampled": 79446,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/items/binders/",
+        "x_robots_tag": "index, follow"
+      },
+      "/llms.txt": {
+        "bytes_sampled": 715,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/llms.txt",
+        "x_robots_tag": "index, follow"
+      },
+      "/openapi.json": {
+        "bytes_sampled": 676,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/openapi.json",
+        "x_robots_tag": "index, follow"
+      },
+      "/products/12317ssfol/": {
+        "bytes_sampled": 6334,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/products/12317ssfol/",
+        "x_robots_tag": "index, follow"
+      },
+      "/robots.txt": {
+        "bytes_sampled": 91,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/robots.txt",
+        "x_robots_tag": "index, follow"
+      },
+      "/sitemap.xml": {
+        "bytes_sampled": 500000,
+        "ok": true,
+        "status": 200,
+        "url": "https://packrift-item-fitment-atlas.vercel.app/sitemap.xml",
+        "x_robots_tag": "index, follow"
+      }
+    },
+    "live_sitemap_matches_local": true,
+    "live_stats_match_local": true,
+    "private_marker_hits": [],
+    "product_html_pages": 1040,
+    "sitemap_missing_local_files": [],
+    "sitemap_url_count": 4070
+  },
+  "errors": [],
+  "package_root": ".",
+  "source_site": "https://packrift-item-fitment-atlas.vercel.app/",
+  "status": "pass",
+  "validated_at": "2026-06-04T04:50:52Z"
+}

@@ -1,0 +1,18 @@
+{
+  "creators": [
+    {
+      "name": "Packrift LLC"
+    }
+  ],
+  "publicationYear": "2026",
+  "publisher": "Packrift LLC",
+  "titles": [
+    {
+      "title": "Packrift Source-Backed Item Fitment Atlas"
+    }
+  ],
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://packrift-item-fitment-atlas.vercel.app"
+}

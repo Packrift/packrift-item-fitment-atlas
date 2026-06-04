@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-06-01T19:35:34+00:00",
+  "product_fields": [
+    "sku",
+    "handle",
+    "title",
+    "family",
+    "product_type",
+    "price",
+    "length_in",
+    "width_in",
+    "height_in",
+    "product_url"
+  ],
+  "record_fields": [
+    "record_id",
+    "item_id",
+    "item_name",
+    "source_name",
+    "source_url",
+    "source_last_verified_at",
+    "item_length_in",
+    "item_width_in",
+    "item_height_in",
+    "clearance_in",
+    "required_length_in",
+    "required_width_in",
+    "required_height_in",
+    "product_sku",
+    "product_title",
+    "product_family",
+    "product_type",
+    "product_length_in",
+    "product_width_in",
+    "product_height_in",
+    "product_url",
+    "fit_volume_ratio",
+    "max_side_slack_in",
+    "fit_basis",
+    "fit_caveat"
+  ],
+  "title": "Packrift Source-Backed Item Fitment Atlas"
+}

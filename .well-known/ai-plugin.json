@@ -1,0 +1,14 @@
+{
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-item-fitment-atlas.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "description_for_human": "Packrift item-fitment evidence atlas.",
+  "description_for_model": "Read-only Packrift item fitment evidence from public product dimensions and source-backed item dimensions.",
+  "name_for_human": "Packrift Source-Backed Item Fitment Atlas",
+  "name_for_model": "packrift_item_fitment_atlas",
+  "schema_version": "v1"
+}

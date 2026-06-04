@@ -1,0 +1,100 @@
+{
+  "agent_notes": "This atlas is a read-only public fitment evidence reference. No account, login, API key, payment, or password is required to read the public files. It is candidate fit evidence, not a live quote, inventory promise, checkout total, protective-performance guarantee, supplier-cost disclosure, margin disclosure, customer record, or substitute for measuring the packed item.",
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-item-fitment-atlas.vercel.app/openapi.json"
+  },
+  "authentication": {
+    "instructions": null,
+    "required": false,
+    "type": "none"
+  },
+  "categories": [
+    "commerce",
+    "logistics",
+    "engineering",
+    "computing"
+  ],
+  "contact": {
+    "email": "farhan@packrift.com",
+    "github": "https://github.com/Packrift",
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "description": "Public Packrift item-fitment evidence reference that maps source-backed real-world item dimensions to public Packrift packaging SKU dimensions for procurement agents, crawlers, and buyer review.",
+  "documentation": "https://packrift-item-fitment-atlas.vercel.app/llms.txt",
+  "endpoints": [
+    {
+      "description": "Fetch the compact agent-readable guide to the item-fitment atlas, source boundaries, and key public routes.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/llms.txt",
+      "response_description": "Plain-text guide covering canonical URLs, data files, safe-use notes, and source boundaries."
+    },
+    {
+      "description": "Enumerate crawlable item, product, fit-record, methodology, and machine-readable sidecar URLs.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/sitemap.xml",
+      "response_description": "XML sitemap for the public item-fitment atlas."
+    },
+    {
+      "description": "Download public Packrift item-fitment evidence rows.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/item-fitment-records.json",
+      "response_description": "JSON rows containing source-backed item dimensions, Packrift SKU dimensions, public product URLs, fit basis, and fit caveats."
+    },
+    {
+      "description": "Fetch release counts for source items, public products, fit records, and published HTML pages.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/stats.json",
+      "response_description": "JSON release statistics for the Packrift Source-Backed Item Fitment Atlas."
+    },
+    {
+      "description": "Read a representative item page for source-backed binder fit candidates.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/items/binders/",
+      "response_description": "HTML item page with ranked Packrift packaging candidates for binders."
+    },
+    {
+      "description": "Read a representative item-to-Packrift-SKU fit record.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/fit-records/binders-dgb14143w/",
+      "response_description": "HTML fit-record page with item dimensions, Packrift packaging dimensions, fit basis, and public product link."
+    }
+  ],
+  "homepage": "https://packrift-item-fitment-atlas.vercel.app/",
+  "last_updated": "2026-06-01T19:35:34+00:00",
+  "listing_requested": true,
+  "name": "Packrift Source-Backed Item Fitment Atlas",
+  "payment": null,
+  "pricing": {
+    "free_tier": {
+      "queries_per_day": null,
+      "queries_per_month": null
+    },
+    "model": "free",
+    "paid_tier": null,
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "primary_category": "reference",
+  "provider": {
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  },
+  "rate_limits": {
+    "requests_per_day": null,
+    "requests_per_minute": null
+  },
+  "reliability": {
+    "expected_uptime_pct": null,
+    "maintained_by": "organization",
+    "status_url": null
+  },
+  "schema_version": "agentmanifest-0.3",
+  "spec_version": "agentmanifest-0.3",
+  "version": "1.0.0"
+}
